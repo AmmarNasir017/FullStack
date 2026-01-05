@@ -1,0 +1,14 @@
+<div class="container">
+  <h2>Available Cars</h2>
+
+  <div class="car-card" *ngFor="let car of cars">
+    
+    <h3>{{ car.name }}</h3>
+    <p>Price: ${{ car.price }}</p>
+    <p>Color: {{ car.color }}</p>
+    
+    <button (click)="buyCar(car.name)">Buy Now</button>
+  
+  </div>
+
+</div>
